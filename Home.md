@@ -4,4 +4,4 @@ This is a test---is the wiki robust enough that I can have students post results
 
 Need something that can share results with the wider world.
 
-Link to page?
+Link to page? [test page 1](https://github.com/mmfausnaugh/tess_transient_web/wiki/Test-page)
